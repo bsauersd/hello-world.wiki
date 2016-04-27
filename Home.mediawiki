@@ -1,0 +1,6 @@
+Welcome to the hello-world wiki!
+We could use this for code tracking
+* Item 1: Create Menu
+* Item 2: Create Painting
+* Item 3: Test
+
